@@ -1,0 +1,19 @@
+# Track only the synthetic and historical forecasting pipelines and their dependencies.
+*
+!/.gitignore
+!/requirements.txt
+!/src/
+!/src/__init__.py
+!/src/config.py
+!/src/contracts.py
+!/src/data_loader.py
+!/src/demo_preliminary.py
+!/src/economic_model.py
+!/src/empirical.py
+!/src/evaluation.py
+!/src/forecasting.py
+!/src/noise_handling.py
+!/src/simulation.py
+!/src/sindy_models.py
+!/src/taylor_curve.py
+!/src/visualization.py
